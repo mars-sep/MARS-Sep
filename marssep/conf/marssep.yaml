@@ -1,0 +1,11 @@
+paths:
+  imagebind_path: "models/Imagebind/3_stages/final_best_s3.pt"
+marssep:
+  modalities: ["audio", "text", "video"]
+  strategy: "pooling"
+rl:
+  clip_range: 0.2
+  entropy_coef: 0.1
+  kl_coef: 0.01
+  use_grpo: true
+  baseline_momentum: 0.92

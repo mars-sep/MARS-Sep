@@ -1,0 +1,4 @@
+paths:
+  imagebind_path: "models/Imagebind/imagebind_huge.pth"
+marssep:
+  strategy: "base"

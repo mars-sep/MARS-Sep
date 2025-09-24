@@ -1,0 +1,4 @@
+paths:
+  imagebind_path: "models/Imagebind/3_stages/best_s3.pt"
+marssep:
+  strategy: "base"
