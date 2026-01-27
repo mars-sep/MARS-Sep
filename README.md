@@ -1,9 +1,9 @@
 # MARS-Sep: Multimodal-Aligned Reinforced Sound Separation
 <p align="center">
   <!-- 作者行 -->
-  <a href="https://github.com/konjak2e8" style="color: inherit; text-decoration: none;">Zihan Zhang</a><sup>1</sup>,
-  Xize Cheng<sup>1</sup>,
-  Zhennan Jiang<sup>2</sup>,
+  <a href="https://github.com/konjak2e8" style="color: inherit; text-decoration: none;">Zihan Zhang</a><sup>1,*</sup>,
+  Xize Cheng<sup>1,*</sup>,
+  Zhennan Jiang<sup>2,*</sup>,
   Dongjie Fu<sup>1</sup>,
   Jingyuan Chen<sup>1</sup>
   <br>
@@ -15,6 +15,7 @@
   <sup>2</sup>CASIA
   <br>
   <sup>†</sup>Corresponding author.
+  <sup>*</sup>Equal contribution
   <br><br>
   <!-- 会议行 -->ICLR 2026
 </p>
