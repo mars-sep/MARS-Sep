@@ -30,6 +30,9 @@
   <a href="https://mars-sep.github.io/" style="text-decoration: none;">
     <img src="https://img.shields.io/badge/Project-Page-blue?logo=googlechrome&logoColor=white" alt="Project Page"/>
   </a>
+  <a href="https://huggingface.co/zihan-audio/MARS-sep" style="text-decoration: none;">
+    <img src="https://img.shields.io/badge/Hugging_Face-Models_&_Datasets-F8D44E.svg?logo=huggingface" alt="HuggingFace">
+  </a>
   &nbsp;&nbsp;&nbsp;
 </p>
 
