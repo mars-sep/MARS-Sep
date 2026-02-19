@@ -3,7 +3,7 @@
   <!-- 作者行 -->
   <a href="https://github.com/konjak2e8" style="color: inherit; text-decoration: none;">Zihan Zhang</a><sup>1,*</sup>,
   Xize Cheng<sup>1,*</sup>,
-  Zhennan Jiang<sup>2,*</sup>,
+  Zhennan Jiang<sup>2</sup>,
   Dongjie Fu<sup>1</sup>,
   Jingyuan Chen<sup>1</sup>
   <br>
